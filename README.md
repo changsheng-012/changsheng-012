@@ -1,10 +1,20 @@
-![Raj Patel · Machine learning and network security. Two kites fly over the river in Ahmedabad at sunset.](./profile.svg)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/day.svg">
+  <img src="./profile.svg" width="100%" alt="Raj Patel · Machine learning and network security. A fox in headphones says hello from behind a laptop.">
+</picture>
 
-I’m **Raj**, a Computer Science and Engineering student at **Nirma University** (B.Tech., 2028).
-
-I build tools that explain why an alert fired. In MailLens, you can see how a single word like *free* changes a spam score. In my research, I study how machine learning detects attacks in network traffic.
+I’m **Raj**, a Computer Science and Engineering student at **Nirma University** (B.Tech., 2028). I study how machine learning detects network attacks and build tools that show people why an alert fired.
 
 I’m open to **summer and winter internships** and **full-time roles after graduation**. [Connect on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/)
+
+<details>
+<summary><strong>Try my spam filter</strong> &nbsp; “Free seats at the design workshop” · Inbox, spam or review?</summary>
+
+**Needs review.** In the Campus Library example, the word *free* triggers a keyword rule. The words *workshop* and *library* push the classifier towards ordinary mail. When the two checks disagree, MailLens leaves the decision to you.
+
+[Inspect the word weights in MailLens](https://changsheng-012.github.io/maillens-spam-filter/)
+
+</details>
 
 ## Research
 
@@ -30,7 +40,7 @@ If only one of six specialist models spots an attack, should the system sound th
 <p>
   <a href="https://github.com/changsheng-012/maillens-spam-filter"><img align="left" src="./assets/mail.svg" width="80" alt="MailLens repository"></a>
   <strong><a href="https://github.com/changsheng-012/maillens-spam-filter">MailLens</a></strong> &nbsp;·&nbsp; <a href="https://changsheng-012.github.io/maillens-spam-filter/">Try the inbox</a><br>
-  Would you flag a free campus workshop as spam? Open the invitation to see why a keyword check and a Naive Bayes classifier disagree.
+  See how a Bloom filter and a Naive Bayes classifier read the same email. Change a few words and compare the verdicts.
   <br clear="left">
 </p>
 
@@ -48,10 +58,21 @@ If only one of six specialist models spots an attack, should the system sound th
   <br clear="left">
 </p>
 
-## Toolkit & community
+## Toolkit
 
 **Languages** &nbsp; Python · C++ · Java · C · JavaScript<br>
 **Machine learning** &nbsp; scikit-learn · TensorFlow · Keras · XGBoost<br>
 **Development** &nbsp; Git · Linux
 
-At Nirma, I help organise technical sessions as an executive member of the **Cyber Security Club**.
+## After class
+
+I help organise technical sessions as an executive member of Nirma’s **Cyber Security Club**. I’m learning **Mandarin** and **French** on Duolingo, and I can write in **Korean**.
+
+<details>
+<summary><strong>The fox knows three greetings.</strong> &nbsp; Which one did you get?</summary>
+
+In light mode, the fox says **你好** (*nǐ hǎo*) in Mandarin. In dark mode, it says **안녕** (*annyeong*) in Korean. Here’s the French version.
+
+<img src="./assets/salut.svg" width="326" alt="The fox winks and says Salut ! in French.">
+
+</details>
