@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 40 36" role="img" aria-labelledby="t d">
+<title id="t">BioSphere</title><desc id="d">Twin planets joined by a single orbit.</desc>
+<defs><clipPath id="frame"><rect width="40" height="36" rx="4"/></clipPath><linearGradient id="sky" x2="0.6" y2="1"><stop offset="0" stop-color="#151d4a" stop-opacity="1"/><stop offset="1" stop-color="#253562" stop-opacity="1"/></linearGradient></defs>
+<g clip-path="url(#frame)"><g shape-rendering="crispEdges"><path fill="url(#sky)" d="M0 0h40v36h-40Z"/>
+<path fill="#181333" opacity="0.53" d="M5 30h30v1h-30ZM9 31h22v1h-22Z"/>
+<path fill="#ffecb4" opacity="0.62" d="M4 7h1v1h-1ZM30 4h1v1h-1ZM32 19h1v1h-1ZM7 26h1v1h-1ZM4 21h1v1h-1ZM34 27h1v1h-1ZM11 4h1v1h-1ZM36 9h1v1h-1ZM18 30h1v1h-1ZM25 32h1v1h-1Z"/>
+<path fill="#b298f5" d="M4 11h1v1h-1ZM28 24h1v1h-1ZM25 30h1v1h-1ZM16 5h1v1h-1ZM34 20h1v1h-1ZM21 28h1v1h-1Z"/>
+<path fill="#181333" d="M26 6h1v1h-1ZM22 7h9v1h-9ZM21 8h11v1h-11ZM20 9h13v1h-13ZM19 10h15v1h-15ZM19 11h15v1h-15ZM18 12h17v1h-17ZM18 13h17v1h-17ZM18 14h17v1h-17ZM18 15h17v1h-17ZM18 16h17v1h-17ZM19 17h15v1h-15ZM19 18h15v1h-15ZM20 19h13v1h-13ZM21 20h11v1h-11ZM22 21h9v1h-9ZM26 22h1v1h-1Z"/>
+<path fill="#6445aa" d="M26 6h1v1h-1ZM22 7h9v1h-9ZM21 8h11v1h-11ZM20 9h13v1h-13ZM20 10h13v1h-13ZM19 11h15v1h-15ZM19 12h15v1h-15ZM19 13h15v1h-15ZM19 14h15v1h-15ZM19 15h15v1h-15ZM20 16h13v1h-13ZM20 17h13v1h-13ZM21 18h11v1h-11ZM22 19h9v1h-9ZM26 20h1v1h-1Z"/>
+<path fill="#9166dc" d="M25 6h1v1h-1ZM22 7h7v1h-7ZM21 8h9v1h-9ZM20 9h11v1h-11ZM19 10h13v1h-13ZM19 11h13v1h-13ZM19 12h13v1h-13ZM19 13h13v1h-13ZM19 14h13v1h-13ZM20 15h11v1h-11ZM21 16h9v1h-9ZM22 17h7v1h-7ZM25 18h1v1h-1Z"/>
+<path fill="#f99373" d="M21 10h6v3h-6Z"/>
+<path fill="#fff29f" d="M21 10h6v1h-6Z"/>
+<path fill="#f99373" d="M22 8h4v2h-4Z"/>
+<path fill="#fff29f" d="M22 8h4v1h-4Z"/>
+<path fill="#f99373" d="M24 12h4v2h-4Z"/>
+<path fill="#fff29f" d="M24 12h4v1h-4Z"/>
+<path fill="#f99373" d="M26 14h4v2h-4Z"/>
+<path fill="#fff29f" d="M26 14h4v1h-4Z"/>
+<path fill="#f99373" d="M26 16h2v2h-2Z"/>
+<path fill="#fff29f" d="M26 16h2v1h-2Z"/>
+<path fill="#f99373" d="M29 9h2v2h-2Z"/>
+<path fill="#fff29f" d="M29 9h2v1h-2Z"/>
+<path fill="#f99373" d="M21 16h2v1h-2Z"/>
+<path fill="#fff29f" d="M21 16h2v1h-2Z"/>
+<path fill="#fff2d6" opacity="0.7" d="M23 7h5v1h-5Z"/>
+<path fill="#181333" d="M15 12h1v1h-1ZM11 13h9v1h-9ZM9 14h13v1h-13ZM8 15h15v1h-15ZM7 16h17v1h-17ZM6 17h19v1h-19ZM6 18h19v1h-19ZM5 19h21v1h-21ZM5 20h21v1h-21ZM5 21h21v1h-21ZM5 22h21v1h-21ZM5 23h21v1h-21ZM5 24h21v1h-21ZM5 25h21v1h-21ZM6 26h19v1h-19ZM6 27h19v1h-19ZM7 28h17v1h-17ZM8 29h15v1h-15ZM9 30h13v1h-13ZM11 31h9v1h-9ZM15 32h1v1h-1Z"/>
+<path fill="#3e4797" d="M15 12h1v1h-1ZM11 13h9v1h-9ZM9 14h13v1h-13ZM8 15h15v1h-15ZM8 16h15v1h-15ZM7 17h17v1h-17ZM7 18h17v1h-17ZM6 19h19v1h-19ZM6 20h19v1h-19ZM6 21h19v1h-19ZM6 22h19v1h-19ZM6 23h19v1h-19ZM7 24h17v1h-17ZM7 25h17v1h-17ZM8 26h15v1h-15ZM8 27h15v1h-15ZM9 28h13v1h-13ZM11 29h9v1h-9ZM15 30h1v1h-1Z"/>
+<path fill="#3182be" d="M14 12h1v1h-1ZM10 13h9v1h-9ZM9 14h11v1h-11ZM8 15h13v1h-13ZM7 16h15v1h-15ZM7 17h15v1h-15ZM6 18h17v1h-17ZM6 19h17v1h-17ZM6 20h17v1h-17ZM6 21h17v1h-17ZM6 22h17v1h-17ZM7 23h15v1h-15ZM7 24h15v1h-15ZM8 25h13v1h-13ZM9 26h11v1h-11ZM10 27h9v1h-9ZM14 28h1v1h-1Z"/>
+<path fill="#4db998" d="M10 18h6v3h-6Z"/>
+<path fill="#beed8d" d="M10 18h6v1h-6Z"/>
+<path fill="#4db998" d="M11 16h4v2h-4Z"/>
+<path fill="#beed8d" d="M11 16h4v1h-4Z"/>
+<path fill="#4db998" d="M13 20h4v2h-4Z"/>
+<path fill="#beed8d" d="M13 20h4v1h-4Z"/>
+<path fill="#4db998" d="M15 22h4v2h-4Z"/>
+<path fill="#beed8d" d="M15 22h4v1h-4Z"/>
+<path fill="#4db998" d="M15 24h2v2h-2Z"/>
+<path fill="#beed8d" d="M15 24h2v1h-2Z"/>
+<path fill="#4db998" d="M18 17h2v2h-2Z"/>
+<path fill="#beed8d" d="M18 17h2v1h-2Z"/>
+<path fill="#4db998" d="M10 24h2v1h-2Z"/>
+<path fill="#beed8d" d="M10 24h2v1h-2Z"/>
+<path fill="#fff2d6" opacity="0.7" d="M12 15h5v1h-5Z"/>
+<path fill="#fff2d6" d="M5 23h1v1h-1ZM4 24h1v1h-1ZM3 25h1v1h-1ZM3 26h1v1h-1ZM4 27h6v1h-6ZM10 26h4v1h-4ZM14 25h3v1h-3ZM17 24h3v1h-3ZM20 23h2v1h-2ZM22 22h3v1h-3ZM25 21h2v1h-2ZM27 20h2v1h-2ZM29 19h2v1h-2ZM31 18h1v1h-1ZM32 17h1v1h-1ZM33 16h1v1h-1ZM34 15h1v1h-1ZM35 14h1v1h-1ZM35 13h1v1h-1ZM34 12h1v1h-1Z"/>
+<path fill="#fff29f" d="M8 8h3v1h-3ZM9 6h1v5h-1Z"/>
+<path fill="#5be6d4" d="M31 26h3v1h-3ZM32 24h1v5h-1Z"/>
+<path fill="#ffc15b" d="M23 21h2v2h-2Z"/></g></g></svg>

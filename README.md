@@ -1,29 +1,57 @@
-![Raj Patel. Software, machine learning and network security.](./profile.svg)
+![Raj Patel · Machine learning and network security. Two kites fly over the river in Ahmedabad at sunset.](./profile.svg)
 
-I’m **Raj Patel**, a Computer Science and Engineering student at **Nirma University** (B.Tech., expected 2028). I build web applications and study how machine learning can spot attacks in network traffic.
+I’m **Raj**, a Computer Science and Engineering student at **Nirma University** (B.Tech., 2028).
 
-I’m open to **summer and winter internships** and **full-time roles after graduation**. [Connect with me on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/).
+I build tools that explain why an alert fired. In MailLens, you can see how a single word like *free* changes a spam score. In my research, I study how machine learning detects attacks in network traffic.
 
-## How can a detector recognise an attack and still stay silent?
+I’m open to **summer and winter internships** and **full-time roles after graduation**. [Connect on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/)
 
-In **SecMoE**, a research project with faculty at Nirma, I traced missed alerts through a system of six specialist models. One specialist recognised web attacks that the combined model labelled as harmless.
+## Research
 
-Changing the model weights fixed the labels, but the alerts were still missing. I tested a rule that let the specialist raise alerts directly. It recovered those warnings on the development data, then exceeded the false alarm limit on a second dataset.
+`Published` &nbsp; **ICTCS 2026** · Ahmedabad, India · 16 December 2026
 
-## Selected projects
+[**Comparative Evaluation of Machine Learning and Deep Learning Approaches for Attack Detection in the Internet of Medical Things (IoMT)**](https://11thinternationalconferenceonict.sched.com/event/2kL7C/comparative-evaluation-of-machine-learning-and-deep-learning-approaches-for-attack-detection-in-the-internet-of-medical-things-iomt)
 
-| Project | What I built |
-| --- | --- |
-| **[Retest Ledger](https://github.com/changsheng-012/retest-ledger)** | An offline dashboard and CLI that explain which vulnerability fixes have retest evidence and plan follow-up reviews within a time budget. |
-| **[Satya Netra](https://github.com/changsheng-012/satya-netra)** | A JavaScript dashboard that checks 2,400 synthetic welfare records across three schemes, explains each flag and exports filtered CSV reports. |
-| **[BioSphere](https://github.com/changsheng-012/biosphere)** | A Java Swing simulation that compares two resource layouts with the same starting conditions. [Replay both worlds](https://changsheng-012.github.io/biosphere/) and export the run as CSV. |
-| **[MailLens](https://github.com/changsheng-012/maillens-spam-filter)** | An email spam filter that shows when a Bloom keyword check and a Naive Bayes classifier disagree. [Try the sample inbox](https://changsheng-012.github.io/maillens-spam-filter/). |
-| **Medical device security** | A 1D convolutional neural network and ensemble classifiers for identifying attacks in CIC-IoMT2024 traffic. |
+My co-authors and I compared six models on medical device traffic from CICIoMT2024. We tested three tasks, from detecting attacks to distinguishing between 19 traffic classes.
 
-## Tools and community
+`Ongoing` &nbsp; **SecMoE** · Intrusion detection
 
-- **Programming** — Python, C++, Java, C and JavaScript
-- **Machine learning** — scikit-learn, TensorFlow, Keras and XGBoost
-- **Development** — Git and Linux
+If only one of six specialist models spots an attack, should the system sound the alarm? I’m studying that trade-off with faculty at Nirma, tracking both missed attacks and false alarms.
 
-I also help organise technical sessions as an executive member of Nirma University’s **Cyber Security Club**.
+## Projects to explore
+
+<p>
+  <a href="https://github.com/changsheng-012/retest-ledger"><img align="left" src="./assets/retest.svg" width="80" alt="Retest Ledger repository"></a>
+  <strong><a href="https://github.com/changsheng-012/retest-ledger">Retest Ledger</a></strong> &nbsp;·&nbsp; <a href="https://changsheng-012.github.io/retest-ledger/">Live demo</a><br>
+  A skipped check can make a security issue look fixed. Inspect the retest history and plan a 45-minute review.
+  <br clear="left">
+</p>
+
+<p>
+  <a href="https://github.com/changsheng-012/maillens-spam-filter"><img align="left" src="./assets/mail.svg" width="80" alt="MailLens repository"></a>
+  <strong><a href="https://github.com/changsheng-012/maillens-spam-filter">MailLens</a></strong> &nbsp;·&nbsp; <a href="https://changsheng-012.github.io/maillens-spam-filter/">Try the inbox</a><br>
+  Would you flag a free campus workshop as spam? Open the invitation to see why a keyword check and a Naive Bayes classifier disagree.
+  <br clear="left">
+</p>
+
+<p>
+  <a href="https://github.com/changsheng-012/biosphere"><img align="left" src="./assets/worlds.svg" width="80" alt="BioSphere repository"></a>
+  <strong><a href="https://github.com/changsheng-012/biosphere">BioSphere</a></strong> &nbsp;·&nbsp; <a href="https://changsheng-012.github.io/biosphere/">Simulate</a><br>
+  Scatter food in one world and cluster it in the other. With seed 42, jump from step 119 to 180 and watch the lead change.
+  <br clear="left">
+</p>
+
+<p>
+  <a href="https://github.com/changsheng-012/satya-netra"><img align="left" src="./assets/netra.svg" width="80" alt="Satya Netra repository"></a>
+  <strong><a href="https://github.com/changsheng-012/satya-netra">Satya Netra</a></strong> &nbsp;·&nbsp; <a href="https://github.com/changsheng-012/satya-netra/blob/main/docs/walkthrough.md">Walkthrough</a><br>
+  Explore 2,400 fictional welfare records. Trace a flagged case back to the rules that put it in the review queue.
+  <br clear="left">
+</p>
+
+## Toolkit & community
+
+**Languages** &nbsp; Python · C++ · Java · C · JavaScript<br>
+**Machine learning** &nbsp; scikit-learn · TensorFlow · Keras · XGBoost<br>
+**Development** &nbsp; Git · Linux
+
+At Nirma, I help organise technical sessions as an executive member of the **Cyber Security Club**.

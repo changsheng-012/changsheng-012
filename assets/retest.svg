@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 40 36" role="img" aria-labelledby="t d">
+<title id="t">Retest Ledger</title><desc id="d">A checklist with a turquoise verification shield.</desc>
+<defs><clipPath id="frame"><rect width="40" height="36" rx="4"/></clipPath><linearGradient id="sky" x2="0.6" y2="1"><stop offset="0" stop-color="#231950" stop-opacity="1"/><stop offset="1" stop-color="#533377" stop-opacity="1"/></linearGradient></defs>
+<g clip-path="url(#frame)"><g shape-rendering="crispEdges"><path fill="url(#sky)" d="M0 0h40v36h-40Z"/>
+<path fill="#181333" opacity="0.53" d="M5 30h30v1h-30ZM9 31h22v1h-22Z"/>
+<path fill="#ffecb4" opacity="0.62" d="M4 7h1v1h-1ZM30 4h1v1h-1ZM32 19h1v1h-1ZM7 26h1v1h-1ZM4 21h1v1h-1ZM34 27h1v1h-1ZM11 4h1v1h-1ZM36 9h1v1h-1ZM18 30h1v1h-1ZM25 32h1v1h-1Z"/>
+<path fill="#181333" d="M10 8h19v21h-19ZM8 10h23v17h-23Z"/>
+<path fill="#864b95" d="M10 7h18v21h-18ZM9 8h20v19h-20Z"/>
+<path fill="#db80a8" d="M10 6h18v20h-18ZM9 7h20v18h-20Z"/>
+<path fill="#ffcb94" d="M11 8h16v16h-16Z"/>
+<path fill="#fff2d6" d="M11 8h15v15h-15Z"/>
+<path fill="#9b646a" d="M14 6h10v3h-10Z"/>
+<path fill="#ffc15b" d="M17 4h4v3h-4ZM15 5h8v3h-8Z"/>
+<path fill="#fff29f" d="M18 5h2v1h-2Z"/>
+<path fill="#288499" d="M13 11h2v2h-2Z"/>
+<path fill="#7c6293" d="M16 11h8v1h-8Z"/>
+<path fill="#288499" d="M13 15h2v2h-2Z"/>
+<path fill="#7c6293" d="M16 15h8v1h-8Z"/>
+<path fill="#288499" d="M13 19h2v2h-2Z"/>
+<path fill="#7c6293" d="M16 19h8v1h-8Z"/>
+<path fill="#181333" d="M20 17h13v9h-13ZM21 16h11v11h-11ZM23 16h7v13h-7ZM25 28h3v2h-3Z"/>
+<path fill="#288499" d="M21 18h11v7h-11ZM22 17h9v9h-9ZM23 17h7v12h-7ZM25 27h3v2h-3Z"/>
+<path fill="#5be6d4" d="M21 18h11v6h-11ZM22 17h9v8h-9ZM23 16h7v10h-7ZM24 22h5v5h-5ZM25 27h3v1h-3Z"/>
+<path fill="#181333" d="M23 21h2v2h-2ZM24 22h2v2h-2ZM25 23h2v2h-2ZM25 23h2v2h-2ZM26 22h2v2h-2ZM27 21h2v2h-2ZM28 20h2v2h-2ZM29 19h2v2h-2Z"/>
+<path fill="#fff29f" d="M4 14h3v1h-3ZM5 12h1v5h-1Z"/>
+<path fill="#5be6d4" d="M32 9h3v1h-3ZM33 7h1v5h-1Z"/></g></g></svg>
