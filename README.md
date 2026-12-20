@@ -16,8 +16,8 @@ Changing the model weights fixed the labels, but the alerts were still missing. 
 | --- | --- |
 | **[Retest Ledger](https://github.com/changsheng-012/retest-ledger)** | An offline dashboard and CLI that explain which vulnerability fixes have retest evidence and plan follow-up reviews within a time budget. |
 | **[Satya Netra](https://github.com/changsheng-012/satya-netra)** | A JavaScript dashboard that checks 2,400 synthetic welfare records across three schemes, explains each flag and exports filtered CSV reports. |
-| **BioSphere** | An educational simulation with a Java backend and a browser interface built with HTML, CSS and JavaScript. |
-| **Email spam detector** | A 10,000-bit Bloom filter for quick keyword checks and a Naive Bayes classifier to score each message. |
+| **[BioSphere](https://github.com/changsheng-012/biosphere)** | A Java Swing simulation that compares two resource layouts with the same starting conditions. [Replay both worlds](https://changsheng-012.github.io/biosphere/) and export the run as CSV. |
+| **[MailLens](https://github.com/changsheng-012/maillens-spam-filter)** | An email spam filter that shows when a Bloom keyword check and a Naive Bayes classifier disagree. [Try the sample inbox](https://changsheng-012.github.io/maillens-spam-filter/). |
 | **Medical device security** | A 1D convolutional neural network and ensemble classifiers for identifying attacks in CIC-IoMT2024 traffic. |
 
 ## Tools and community
