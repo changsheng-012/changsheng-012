@@ -5,7 +5,9 @@
 
 I’m **Raj**, a Computer Science and Engineering student at **Nirma University** (B.Tech., 2028). I study how machine learning detects network attacks and build tools that show people why an alert fired.
 
-I’m open to **summer and winter internships** and **full-time roles after graduation**. [Connect on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/)
+I’m open to **summer and winter internships** and **full-time roles after graduation**.
+
+[**View my portfolio**](https://changsheng-012.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/)
 
 <details>
 <summary><strong>Try my spam filter</strong> &nbsp; “Free seats at the design workshop” · Inbox, spam or review?</summary>
