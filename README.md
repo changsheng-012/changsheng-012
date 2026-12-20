@@ -14,6 +14,7 @@ Changing the model weights fixed the labels, but the alerts were still missing. 
 
 | Project | What I built |
 | --- | --- |
+| **[Satya Netra](https://github.com/changsheng-012/satya-netra)** | A JavaScript dashboard that checks 2,400 synthetic welfare records across three schemes, explains each flag and exports filtered CSV reports. |
 | **BioSphere** | An educational simulation with a Java backend and a browser interface built with HTML, CSS and JavaScript. |
 | **Email spam detector** | A 10,000-bit Bloom filter for quick keyword checks and a Naive Bayes classifier to score each message. |
 | **Medical device security** | A 1D convolutional neural network and ensemble classifiers for identifying attacks in CIC-IoMT2024 traffic. |
