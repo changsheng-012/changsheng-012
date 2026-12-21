@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="288" viewBox="0 0 80 72" role="img" aria-labelledby="t d">
+<title id="t">Switchyard</title>
+<desc id="d">Two streams of blue and green packets enter a network switch. A bright blue packet leaves first.</desc>
+<defs>
+  <linearGradient id="sky" x2=".55" y2="1"><stop stop-color="#1d1749"/><stop offset="1" stop-color="#41317f"/></linearGradient>
+  <clipPath id="frame"><rect width="80" height="72" rx="8"/></clipPath>
+  <g id="port"><path fill="#170e37" d="M0 0h7v6H0z"/><path fill="#b89ff9" d="M1 1h5v1H1z"/><path fill="#6df9c4" d="M1 8h3v2H1z"/></g>
+  <g id="video"><path fill="#1f1652" d="M0 0h12v12H0z"/><path fill="#61beff" d="M1 1h10v10H1z"/><path fill="#3470ef" d="M1 9h9V1h1v10H1z"/><path fill="#c7f4ff" d="M2 2h6v2H2z"/></g>
+  <g id="file"><path fill="#1f1652" d="M0 0h12v12H0z"/><path fill="#55f0bd" d="M1 1h10v10H1z"/><path fill="#12ad99" d="M1 9h9V1h1v10H1z"/><path fill="#cdffdf" d="M2 2h6v2H2z"/></g>
+</defs>
+<g clip-path="url(#frame)" shape-rendering="crispEdges">
+  <path fill="url(#sky)" d="M0 0h80v72H0z"/>
+  <path fill="#c1b1fc" d="M7 8h2v2H7zM72 45h2v2h-2zM33 13h2v2h-2zM39 62h2v2h-2zM30 6h1v1h-1zM61 56h2v2h-2zM51 8h2v2h-2zM8 36h2v2H8z"/>
+  <path d="M0 20h21v5h7v5h9M0 54h19v-5h10v-5h9M44 25h10v-5h26" fill="none" stroke="#8470dd" stroke-width="3"/>
+  <path fill="#241748" d="M20 51h44v5H20zM25 56h34v2H25z"/>
+  <use href="#video" x="6" y="14"/><use href="#file" x="5" y="48"/>
+  <path fill="#181238" d="M25 21h31v3h3v4h3v5h2v16h-3v3H22v-3h-3V33h2v-5h2v-5h2z"/>
+  <path fill="#f7975a" d="M25 25h32v5h3v5h2v14H21V35h2v-5h2z"/>
+  <path fill="#ffd396" d="M26 24h30v5h2v4H24v-4h2z"/>
+  <path fill="#fff1c6" d="M27 24h28v2H27zM22 34h39v2H22z"/>
+  <path fill="#7f366a" d="M22 37h39v11H22z"/>
+  <use href="#port" x="24" y="38"/><use href="#port" x="33" y="38"/><use href="#port" x="42" y="38"/><use href="#port" x="51" y="38"/>
+  <path fill="#71385a" d="M33 29h14v-2h3v2h2v2h-2v1h-3v-1H33z"/>
+  <use href="#video" x="64" y="14"/>
+  <path fill="#ffed9d" d="M63 6h2v3h3v2h-3v3h-2v-3h-3V9h3zM13 30h2v2h2v2h-2v2h-2v-2h-2v-2h2zM54 57h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+</g></svg>

@@ -3,11 +3,35 @@
   <img src="./profile.svg" width="100%" alt="Raj Patel · Machine learning and network security. A fox in headphones says hello from behind a laptop.">
 </picture>
 
-I’m **Raj**, a Computer Science and Engineering student at **Nirma University** (B.Tech., 2028). I study how machine learning detects network attacks and build tools that show people why an alert fired.
+I’m **Raj**, a Computer Science and Engineering student at **Nirma University** (B.Tech., 2028). I study how machine learning detects network attacks. I also build interactive tools that show why a packet dropped or a security alert fired.
 
 I’m open to **summer and winter internships** and **full-time roles after graduation**.
 
 [**View my portfolio**](https://changsheng-012.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/)
+
+## What happened to packet #70?
+
+<a href="https://changsheng-012.github.io/switchyard/"><img src="./assets/switchyard.svg" align="left" width="96" alt="Open Switchyard’s interactive lab"></a>
+
+[**Switchyard**](https://github.com/changsheng-012/switchyard) &nbsp;·&nbsp; Python, Ryu, OpenFlow 1.3 and Mininet
+
+A video call and a download share a 5 Mbps link. [Switch the queue policy](https://changsheng-012.github.io/#switchyard) and see what happens to the same video packet.
+
+<br clear="left">
+
+<details>
+<summary><strong>See what changed in the Linux experiment</strong></summary>
+
+I ran three pairs of ten-second trials with a 3 Mbps UDP stream and a TCP transfer. The two flows shared the same switch port.
+
+| Receiver measurement | Shared queue | Priority queues |
+| --- | ---: | ---: |
+| UDP packets lost | 38 of 9,375 | 0 of 9,375 |
+| Mean TCP throughput | 1.856 Mbps | 1.800 Mbps |
+
+The [packet replay](https://changsheng-012.github.io/switchyard/) uses a simulation. The table shows [iperf3 measurements and OpenFlow counters](https://github.com/changsheng-012/switchyard/blob/main/evidence/receiver-results.txt) from the [Mininet run](https://github.com/changsheng-012/switchyard/actions/runs/50808046842).
+
+</details>
 
 <details>
 <summary><strong>Try my spam filter</strong> &nbsp; “Free seats at the design workshop” · Inbox, spam or review?</summary>
@@ -30,7 +54,7 @@ My co-authors and I compared six models on medical device traffic from CICIoMT20
 
 If only one of six specialist models spots an attack, should the system sound the alarm? I’m studying that trade-off with faculty at Nirma, tracking both missed attacks and false alarms.
 
-## Projects to explore
+## More projects to explore
 
 <p>
   <a href="https://github.com/changsheng-012/retest-ledger"><img align="left" src="./assets/retest.svg" width="80" alt="Retest Ledger repository"></a>
@@ -64,7 +88,8 @@ If only one of six specialist models spots an attack, should the system sound th
 
 **Languages** &nbsp; Python · C++ · Java · C · JavaScript<br>
 **Machine learning** &nbsp; scikit-learn · TensorFlow · Keras · XGBoost<br>
-**Development** &nbsp; Git · Linux
+**Networking** &nbsp; OpenFlow · Ryu · Mininet · Open vSwitch<br>
+**Development** &nbsp; Git · Linux · GitHub Actions
 
 ## After class
 
