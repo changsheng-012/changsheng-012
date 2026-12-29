@@ -57,6 +57,13 @@ If only one of six specialist models spots an attack, should the system sound th
 ## More projects to explore
 
 <p>
+  <a href="https://github.com/changsheng-012/cutpath"><img align="left" src="./assets/cutpath.svg" width="80" alt="CutPath firewall reviewer"></a>
+  <strong><a href="https://github.com/changsheng-012/cutpath">CutPath</a></strong> &nbsp;·&nbsp; <a href="https://changsheng-012.github.io/cutpath/">Try the firewall review</a><br>
+  A request for one database connection opens 24 permissions. Trace the rule that allowed all 24, then narrow it to the one approved connection.
+  <br clear="left">
+</p>
+
+<p>
   <a href="https://github.com/changsheng-012/retest-ledger"><img align="left" src="./assets/retest.svg" width="80" alt="Retest Ledger repository"></a>
   <strong><a href="https://github.com/changsheng-012/retest-ledger">Retest Ledger</a></strong> &nbsp;·&nbsp; <a href="https://changsheng-012.github.io/retest-ledger/">Live demo</a><br>
   A skipped check can make a security issue look fixed. Inspect the retest history and plan a 45-minute review.

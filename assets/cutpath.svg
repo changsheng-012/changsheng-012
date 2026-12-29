@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 40 36" role="img" aria-labelledby="t d">
+<title id="t">CutPath</title><desc id="d">A mint path through a brick firewall connects two computers.</desc>
+<defs>
+<linearGradient id="sky" x2=".7" y2="1"><stop stop-color="#102540"/><stop offset="1" stop-color="#135657"/></linearGradient>
+<clipPath id="frame"><rect width="40" height="36" rx="4"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" shape-rendering="crispEdges">
+<path fill="url(#sky)" d="M0 0h40v36H0z"/>
+<path fill="#82b4b5" d="M6 5h1v1H6zM32 8h1v1h-1zM2 26h1v1H2zM36 28h1v1h-1zM9 29h1v1H9zM3 10h1v1H3zM29 31h1v1h-1z"/>
+<path fill="#081934" d="M12 6h16v24H12zM10 30h20v1H10z"/>
+<path fill="#dc6248" d="M13 7h6v3h-6zM20 7h7v3h-7zM13 11h3v3h-3zM17 11h6v3h-6zM24 11h3v3h-3zM13 15h14v1H13zM13 21h3v3h-3zM17 21h6v3h-6zM24 21h3v3h-3zM13 25h6v4h-6zM20 25h7v4h-7z"/>
+<path fill="#ffae72" d="M13 7h6v1h-6zM20 7h7v1h-7zM13 11h3v1h-3zM17 11h6v1h-6zM24 11h3v1h-3zM13 21h3v1h-3zM17 21h6v1h-6zM24 21h3v1h-3zM13 25h6v1h-6zM20 25h7v1h-7z"/>
+<path fill="#8bfcd3" d="M6 17h21v2H6zM24 16h2v4h-2zM23 15h2v6h-2zM28 17h6v2h-6z"/>
+<g id="host"><path fill="#081934" d="M1 14h10v8H1zM3 22h6v2H3z"/><path fill="#c5fff5" d="M2 15h8v6H2zM5 21h2v1H5zM3 22h6v1H3z"/><path fill="#148679" d="M3 16h6v4H3z"/><path fill="#72fbd3" d="M3 16h3v1H3z"/></g>
+<use href="#host" x="28"/>
+</g></svg>
