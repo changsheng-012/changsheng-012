@@ -7,7 +7,7 @@ I’m **Raj**, a Computer Science and Engineering student at **Nirma University*
 
 I’m open to **summer and winter internships** and **full-time roles after graduation**.
 
-[**View my portfolio**](https://changsheng-012.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/)
+[**View my portfolio**](https://changsheng-012.github.io/) · [Offline portfolio & demos (ZIP)](https://github.com/changsheng-012/changsheng-012.github.io/raw/refs/heads/main/Raj_Patel_Portfolio.zip) · [Connect on LinkedIn](https://www.linkedin.com/in/raj-patel-896723308/)
 
 ## What happened to packet #70?
 
